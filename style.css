@@ -12,21 +12,19 @@ body {
 }
 
 #container {
+    box-sizing: content-box;
     display: flex;
     width: 960px;
     height: 960px;
     flex-wrap: wrap;
     justify-content: flex-start;
     align-items: flex-start;
+    border: 5px solid brown;
 }
 
-.default {
-    background-color: rgb(220, 220, 220);
-}
-
-.modified {
-    background-color: darkred;
-}
+/* .default {
+    background-color: rgb(0, 0, 0, 0);
+} */
 
 button {
     margin: 20px;
